@@ -15,3 +15,5 @@ services:
       - /data/traefik/letsencrypt:/letsencrypt
     environment:
       - CLOUDFLARE_DNS_API_TOKEN
+    security_opt:
+      - apparmor=unconfined

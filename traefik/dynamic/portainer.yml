@@ -11,5 +11,5 @@ http:
     portainer:
       loadBalancer:
         servers:
-          - url: "https://10.10.0.102:9443"
+          - url: "https://192.168.2.102:9443"
         serversTransport: insecureSkipVerifyTransport

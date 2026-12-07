@@ -11,4 +11,4 @@ http:
     arr_radarr:
       loadBalancer:
         servers:
-          - url: "http://10.10.0.102:7878"
+          - url: "http://192.168.2.102:7878"

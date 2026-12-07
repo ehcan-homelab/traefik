@@ -11,4 +11,4 @@ http:
     jellyfin:
       loadBalancer:
         servers:
-          - url: "http://10.10.0.101:8096"
+          - url: "http://192.168.2.101:8096"

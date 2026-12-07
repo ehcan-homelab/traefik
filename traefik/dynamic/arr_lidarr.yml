@@ -11,4 +11,4 @@ http:
     arr_lidarr:
       loadBalancer:
         servers:
-          - url: "http://10.10.0.102:8686"
+          - url: "http://192.168.2.102:8686"
